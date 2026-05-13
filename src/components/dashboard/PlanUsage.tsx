@@ -26,9 +26,6 @@ export default function PlanUsage() {
           <button className="bg-[#3B82F6] hover:bg-[#2563EB] text-white px-6 py-2 rounded-lg font-bold text-sm transition-all">
             立即升级
           </button>
-          <button className="bg-[#0B1020] border border-[#1F2937] hover:bg-[#111827] text-text px-6 py-2 rounded-lg font-bold text-sm transition-all">
-            查看账单
-          </button>
         </div>
       </div>
     </div>
